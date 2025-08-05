@@ -28,12 +28,12 @@ const Notification = () => {
             console.log("🚀 بدء تهيئة OneSignal باستخدام Deferred...");
 
             await OneSignal.init({
-              appId: "0f5304b0-aea7-4f4a-8eb3-0e715915a563", // ⚠️ ضع App ID الصحيح هنا
+              appId: "c79ac96e-e8f8-4f9f-b94f-70f72d81bc3e", // ⚠️ ضع App ID الصحيح هنا
               safari_web_id: "",
               notifyButton: {
                 enable: true,
               },
-              allowLocalhostAsSecureOrigin: true,
+              allowLocalhostAsSecureOrigin: false,
             });
 
             console.log("✅ OneSignal تم تهيئته بنجاح");
